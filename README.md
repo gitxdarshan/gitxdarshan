@@ -113,8 +113,7 @@ I primarily build with **Python** and spend my time understanding how technology
 | `02` | [**Firebase-Based Chat Application**](https://darshan.indevs.in/projects/firebase-chat-application) | Web Dev · Firebase | Real-time web messaging exploring backend integration and live data sync workflows. |
 | `03` | [**Niti Vahan – Robotics & Path Tracking**](https://darshan.indevs.in/projects/niti-vahan-robotics-path-tracking) | Python · CoppeliaSim | Ackermann steering and autonomous path tracking with CSV trajectory logs (e-Yantra / Niti Vahan). |
 | `04` | [**Telegram SMS Forwarder**](https://darshan.indevs.in/projects/telegram-sms-forwarder) | Python · Telegram API | Automation pipeline relaying filtered mobile SMS alerts to a Telegram chat. |
-| `05` | [**Laser-Cut Trophy & Personalized Keychain**](https://darshan.indevs.in/projects/laser-cut-trophy-keychain) | Laser Cutting · MDF · 3D Printing | Engineering workshop fabrication translating vector CAD designs into physical builds. |
-| `06` | [**QR-Based Security Guard Check-In System**](https://darshan.indevs.in/projects/qr-security-guard-checkin) | QR Codes · Web Dev | Concept workflow for digital checkpoint verification and shift attendance logging. |
+| `05` | [**QR-Based Security Guard Check-In System**](https://darshan.indevs.in/projects/qr-security-guard-checkin) | QR Codes · Web Dev | Concept workflow for digital checkpoint verification and shift attendance logging. |
 
 > Also see my live portfolio source repository: [**`gitxdarshan/darshan-portfolio`**](https://github.com/gitxdarshan/darshan-portfolio)
 
